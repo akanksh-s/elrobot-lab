@@ -1,0 +1,12 @@
+# Simulation
+mujoco==4.1.0
+numpy
+imageio
+imageio-ffmpeg
+pillow
+pyarrow
+# SmolVLA runtime (torch is installed separately by setup.sh: CPU or CUDA build)
+transformers==5.3.0
+safetensors
+huggingface_hub
+num2words

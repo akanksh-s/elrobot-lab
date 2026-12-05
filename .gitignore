@@ -1,0 +1,20 @@
+# Third-party checkout (clone separately, see README)
+norma-core/
+
+# Station release binaries and its data (calibration lives in station_data!)
+station/*
+!station/start_station.sh
+
+# Python / sim artifacts
+__pycache__/
+*.pyc
+sim/.venv/
+sim/data/
+sim/checkpoints/
+sim/assets/
+sim/elrobot_tmp.urdf
+
+# Personal / unrelated files in the working folder
+*.png
+!docs/**/*.png
+custom-gripper.md
